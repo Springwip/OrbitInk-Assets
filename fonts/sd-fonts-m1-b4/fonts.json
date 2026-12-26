@@ -8,23 +8,23 @@
    "files": [
     {
      "name": "Alegreya-Bold.ttf",
-     "size": 236144,
-     "crc32": 2427054757
+     "size": 236192,
+     "crc32": 1700795461
     },
     {
      "name": "Alegreya-Italic.ttf",
-     "size": 232164,
-     "crc32": 4009122243
+     "size": 232212,
+     "crc32": 42167382
     },
     {
      "name": "Alegreya-BoldItalic.ttf",
-     "size": 234440,
-     "crc32": 455142165
+     "size": 234488,
+     "crc32": 1495905931
     },
     {
      "name": "Alegreya-Regular.ttf",
-     "size": 233688,
-     "crc32": 3894476006
+     "size": 233736,
+     "crc32": 926221882
     }
    ]
   },
@@ -35,23 +35,23 @@
    "files": [
     {
      "name": "AtkinsonHyperlegibleNext-Bold.ttf",
-     "size": 44256,
-     "crc32": 248022099
+     "size": 44336,
+     "crc32": 3312782155
     },
     {
      "name": "AtkinsonHyperlegibleNext-Italic.ttf",
-     "size": 48772,
-     "crc32": 1427636466
+     "size": 48856,
+     "crc32": 647577514
     },
     {
      "name": "AtkinsonHyperlegibleNext-BoldItalic.ttf",
-     "size": 48748,
-     "crc32": 1905097916
+     "size": 48832,
+     "crc32": 3408105221
     },
     {
      "name": "AtkinsonHyperlegibleNext-Regular.ttf",
-     "size": 43732,
-     "crc32": 3185357667
+     "size": 43812,
+     "crc32": 4090338048
     }
    ]
   },
@@ -89,23 +89,23 @@
    "files": [
     {
      "name": "ChareInk-Bold.ttf",
-     "size": 559948,
-     "crc32": 3009845352
+     "size": 559988,
+     "crc32": 1130568954
     },
     {
      "name": "ChareInk-Italic.ttf",
-     "size": 570868,
-     "crc32": 3497919835
+     "size": 570912,
+     "crc32": 3143570139
     },
     {
      "name": "ChareInk-BoldItalic.ttf",
-     "size": 572820,
-     "crc32": 1654228933
+     "size": 572860,
+     "crc32": 14969895
     },
     {
      "name": "ChareInk-Regular.ttf",
-     "size": 555568,
-     "crc32": 2549769864
+     "size": 555608,
+     "crc32": 415264346
     }
    ]
   },
@@ -116,23 +116,23 @@
    "files": [
     {
      "name": "Domitian-Bold.otf",
-     "size": 142012,
-     "crc32": 2102347079
+     "size": 142084,
+     "crc32": 296018341
     },
     {
      "name": "Domitian-Italic.otf",
-     "size": 147376,
-     "crc32": 3451804831
+     "size": 147448,
+     "crc32": 2668925663
     },
     {
      "name": "Domitian-BoldItalic.otf",
-     "size": 148420,
-     "crc32": 343838731
+     "size": 148492,
+     "crc32": 4139452374
     },
     {
      "name": "Domitian-Regular.otf",
-     "size": 175660,
-     "crc32": 638512320
+     "size": 175732,
+     "crc32": 3019933075
     }
    ]
   },
@@ -251,23 +251,23 @@
    "files": [
     {
      "name": "Inter-Bold.ttf",
-     "size": 264512,
-     "crc32": 2005589261
+     "size": 264724,
+     "crc32": 3575622590
     },
     {
      "name": "Inter-Italic.ttf",
-     "size": 266036,
-     "crc32": 140214485
+     "size": 266280,
+     "crc32": 2675205034
     },
     {
      "name": "Inter-BoldItalic.ttf",
-     "size": 272644,
-     "crc32": 4029664462
+     "size": 272888,
+     "crc32": 4128635580
     },
     {
      "name": "Inter-Regular.ttf",
-     "size": 262948,
-     "crc32": 1563760228
+     "size": 263160,
+     "crc32": 4085993004
     }
    ]
   },
@@ -305,23 +305,23 @@
    "files": [
     {
      "name": "LexicaUltralegible-Bold.ttf",
-     "size": 54268,
-     "crc32": 2953387048
+     "size": 54348,
+     "crc32": 2020782557
     },
     {
      "name": "LexicaUltralegible-Italic.ttf",
-     "size": 56172,
-     "crc32": 2592341722
+     "size": 56252,
+     "crc32": 2194322827
     },
     {
      "name": "LexicaUltralegible-BoldItalic.ttf",
-     "size": 53688,
-     "crc32": 3377605130
+     "size": 53768,
+     "crc32": 3722933529
     },
     {
      "name": "LexicaUltralegible-Regular.ttf",
-     "size": 55812,
-     "crc32": 2424677999
+     "size": 55892,
+     "crc32": 3809994064
     }
    ]
   },
@@ -359,23 +359,23 @@
    "files": [
     {
      "name": "Literata-Bold.ttf",
-     "size": 221312,
-     "crc32": 1264522934
+     "size": 221352,
+     "crc32": 2365138264
     },
     {
      "name": "Literata-Italic.ttf",
-     "size": 206492,
-     "crc32": 2896497249
+     "size": 206532,
+     "crc32": 784141320
     },
     {
      "name": "Literata-BoldItalic.ttf",
-     "size": 215904,
-     "crc32": 887892176
+     "size": 215944,
+     "crc32": 756600299
     },
     {
      "name": "Literata-Regular.ttf",
-     "size": 215848,
-     "crc32": 1554861311
+     "size": 215888,
+     "crc32": 3059042094
     }
    ]
   },
@@ -440,23 +440,23 @@
    "files": [
     {
      "name": "NotoSansExtended-Bold.ttf",
-     "size": 323236,
-     "crc32": 792244569
+     "size": 323276,
+     "crc32": 1342865994
     },
     {
      "name": "NotoSansExtended-Italic.ttf",
-     "size": 329080,
-     "crc32": 2177636188
+     "size": 329120,
+     "crc32": 569178452
     },
     {
      "name": "NotoSansExtended-BoldItalic.ttf",
-     "size": 330568,
-     "crc32": 58059696
+     "size": 330608,
+     "crc32": 1928650323
     },
     {
      "name": "NotoSansExtended-Regular.ttf",
-     "size": 322048,
-     "crc32": 1636050310
+     "size": 322088,
+     "crc32": 1214613885
     }
    ]
   },
@@ -467,23 +467,23 @@
    "files": [
     {
      "name": "NotoSerifExtended-Bold.ttf",
-     "size": 298892,
-     "crc32": 2952583315
+     "size": 298932,
+     "crc32": 129730150
     },
     {
      "name": "NotoSerifExtended-Italic.ttf",
-     "size": 323728,
-     "crc32": 2788976608
+     "size": 323768,
+     "crc32": 976422474
     },
     {
      "name": "NotoSerifExtended-BoldItalic.ttf",
-     "size": 324620,
-     "crc32": 3452999145
+     "size": 324660,
+     "crc32": 3217975343
     },
     {
      "name": "NotoSerifExtended-Regular.ttf",
-     "size": 297712,
-     "crc32": 2569015532
+     "size": 297752,
+     "crc32": 2572599683
     }
    ]
   },
@@ -602,23 +602,23 @@
    "files": [
     {
      "name": "Tinos-Bold.ttf",
-     "size": 232384,
-     "crc32": 3480998225
+     "size": 232428,
+     "crc32": 2744330349
     },
     {
      "name": "Tinos-Italic.ttf",
-     "size": 240260,
-     "crc32": 2492746826
+     "size": 240304,
+     "crc32": 3225844828
     },
     {
      "name": "Tinos-BoldItalic.ttf",
-     "size": 238488,
-     "crc32": 1836603483
+     "size": 238528,
+     "crc32": 859901455
     },
     {
      "name": "Tinos-Regular.ttf",
-     "size": 209264,
-     "crc32": 2173963355
+     "size": 209304,
+     "crc32": 2314901677
     }
    ]
   },
@@ -629,23 +629,23 @@
    "files": [
     {
      "name": "Vollkorn-Bold.ttf",
-     "size": 300652,
-     "crc32": 2878565772
+     "size": 302584,
+     "crc32": 145892048
     },
     {
      "name": "Vollkorn-Italic.ttf",
-     "size": 226172,
-     "crc32": 2571115312
+     "size": 228108,
+     "crc32": 3078686025
     },
     {
      "name": "Vollkorn-BoldItalic.ttf",
-     "size": 227884,
-     "crc32": 2323596212
+     "size": 229816,
+     "crc32": 2890071357
     },
     {
      "name": "Vollkorn-Regular.ttf",
-     "size": 298772,
-     "crc32": 2501481391
+     "size": 300700,
+     "crc32": 3552220593
     }
    ]
   }
