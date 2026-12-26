@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "dictionaries": [
+  {
+   "name": "wiktionnaire-fr",
+   "label": "Français",
+   "size": 50617852,
+   "sha256": "df38b447c626e8dfd2c104af4caff4438c0c9b83060725516de2e79b673e5730"
+  },
+  {
+   "name": "wiktionnaire-fr-leger",
+   "label": "Français léger",
+   "size": 26906641,
+   "sha256": "8e3437394da2c471ed70fdeefe2e27c20b954729731f634aeb33b73decd91130"
+  },
+  {
+   "name": "wikcionario-pt",
+   "label": "Português",
+   "size": 10789396,
+   "sha256": "04763cf7444eeac11b21ac913e52a8699be09ecd303fb7b7ad354c76860375b1"
+  },
+  {
+   "name": "wiktionary-en",
+   "label": "English",
+   "size": 50370496,
+   "sha256": "fbf7ceea155bb9c83524e84d9a3a55b1eb8a5e846bb9414f14d5be98f5cc6c00"
+  },
+  {
+   "name": "wiktionnaire-pt-fr",
+   "label": "Português-français",
+   "size": 2212589,
+   "sha256": "2ca8f249a1345b5a0dfcc3049a7863051072cbc62b9525a5af59845963c10ab7"
+  },
+  {
+   "name": "wiktionnaire-en-fr",
+   "label": "English-français",
+   "size": 6400538,
+   "sha256": "dd54681da8b9f891bf487347824b12396c90502993ed8bbc273702767918485e"
+  }
+ ]
+}

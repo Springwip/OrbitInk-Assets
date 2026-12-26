@@ -5,8 +5,8 @@ fonts, dictionaries and hyphenation packs. You do not need to get anything here 
 does it from its settings.
 
 The addresses below are written in published firmware: a file already online is never moved or
-removed. The firmware also knows the exact content of each dictionary, so a dictionary is never
-replaced: a new edition gets new file names.
+removed. A font or a dictionary can be replaced in place, in the same commit as its line in the
+list the reader loads: `fonts/fonts.json` or `dictionaries/dictionaries.json`.
 
 ## Fonts
 
@@ -49,11 +49,12 @@ The choice of families comes from [CrossInk](https://github.com/uxjulia/crossink
 
 ## Dictionaries
 
-`dictionaries/` holds StarDict archives made by `scripts/build_dictionaries.py` in the
-OrbitInk repository, from the 1 December 2026 edition of [Wiktionary](https://www.wiktionary.org),
-converted to StarDict by [xxyzz](https://github.com/xxyzz/wiktionary_stardict). They are shared under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each archive carries its credit and
-the list of changes.
+`dictionaries/` holds the list (`dictionaries.json`) and the StarDict archives, made by
+`scripts/build_dictionaries.py` in the OrbitInk repository, from the 1 December 2026 edition of
+[Wiktionary](https://www.wiktionary.org), converted to StarDict by
+[xxyzz](https://github.com/xxyzz/wiktionary_stardict). They are shared under [CC BY-SA
+4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each archive carries its credit and the list
+of changes.
 
 | Archive | Content |
 | --- | --- |
