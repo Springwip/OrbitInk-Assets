@@ -1,0 +1,653 @@
+{
+ "version": 1,
+ "families": [
+  {
+   "name": "Alegreya",
+   "description": "Calligraphic serif/display",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "Alegreya-Bold.ttf",
+     "size": 236144,
+     "crc32": 2427054757
+    },
+    {
+     "name": "Alegreya-Italic.ttf",
+     "size": 232164,
+     "crc32": 4009122243
+    },
+    {
+     "name": "Alegreya-BoldItalic.ttf",
+     "size": 234440,
+     "crc32": 455142165
+    },
+    {
+     "name": "Alegreya-Regular.ttf",
+     "size": 233688,
+     "crc32": 3894476006
+    }
+   ]
+  },
+  {
+   "name": "AtkinsonHyperlegibleNext",
+   "description": "Accessibility font for low vision",
+   "languages": "Latin",
+   "files": [
+    {
+     "name": "AtkinsonHyperlegibleNext-Bold.ttf",
+     "size": 44256,
+     "crc32": 248022099
+    },
+    {
+     "name": "AtkinsonHyperlegibleNext-Italic.ttf",
+     "size": 48772,
+     "crc32": 1427636466
+    },
+    {
+     "name": "AtkinsonHyperlegibleNext-BoldItalic.ttf",
+     "size": 48748,
+     "crc32": 1905097916
+    },
+    {
+     "name": "AtkinsonHyperlegibleNext-Regular.ttf",
+     "size": 43732,
+     "crc32": 3185357667
+    }
+   ]
+  },
+  {
+   "name": "Bitter",
+   "description": "Slab serif designed for e-ink",
+   "languages": "Latin, Cyrillic",
+   "files": [
+    {
+     "name": "Bitter-Bold.ttf",
+     "size": 101928,
+     "crc32": 3447340340
+    },
+    {
+     "name": "Bitter-Italic.ttf",
+     "size": 100628,
+     "crc32": 2163392931
+    },
+    {
+     "name": "Bitter-BoldItalic.ttf",
+     "size": 100540,
+     "crc32": 392291615
+    },
+    {
+     "name": "Bitter-Regular.ttf",
+     "size": 118184,
+     "crc32": 138098222
+    }
+   ]
+  },
+  {
+   "name": "ChareInk",
+   "description": "E-ink optimized serif for comfortable reading",
+   "languages": "Latin, Cyrillic",
+   "files": [
+    {
+     "name": "ChareInk-Bold.ttf",
+     "size": 559948,
+     "crc32": 3009845352
+    },
+    {
+     "name": "ChareInk-Italic.ttf",
+     "size": 570868,
+     "crc32": 3497919835
+    },
+    {
+     "name": "ChareInk-BoldItalic.ttf",
+     "size": 572820,
+     "crc32": 1654228933
+    },
+    {
+     "name": "ChareInk-Regular.ttf",
+     "size": 555568,
+     "crc32": 2549769864
+    }
+   ]
+  },
+  {
+   "name": "Domitian",
+   "description": "A humanist serif for literary reading",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "Domitian-Bold.otf",
+     "size": 142012,
+     "crc32": 2102347079
+    },
+    {
+     "name": "Domitian-Italic.otf",
+     "size": 147376,
+     "crc32": 3451804831
+    },
+    {
+     "name": "Domitian-BoldItalic.otf",
+     "size": 148420,
+     "crc32": 343838731
+    },
+    {
+     "name": "Domitian-Regular.otf",
+     "size": 175660,
+     "crc32": 638512320
+    }
+   ]
+  },
+  {
+   "name": "GentiumBookPlus",
+   "description": "Scholarly serif with wide Unicode coverage",
+   "languages": "Latin, Greek, Cyrillic, IPA",
+   "files": [
+    {
+     "name": "GentiumBookPlus-Bold.ttf",
+     "size": 834852,
+     "crc32": 3286977953
+    },
+    {
+     "name": "GentiumBookPlus-Italic.ttf",
+     "size": 882904,
+     "crc32": 3028679181
+    },
+    {
+     "name": "GentiumBookPlus-BoldItalic.ttf",
+     "size": 891412,
+     "crc32": 2481830883
+    },
+    {
+     "name": "GentiumBookPlus-Regular.ttf",
+     "size": 818952,
+     "crc32": 3923420276
+    }
+   ]
+  },
+  {
+   "name": "IBMPlexMono",
+   "description": "Monospace for code and technical reading",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "IBMPlexMono-Bold.ttf",
+     "size": 137784,
+     "crc32": 3337667120
+    },
+    {
+     "name": "IBMPlexMono-Italic.ttf",
+     "size": 143920,
+     "crc32": 863417465
+    },
+    {
+     "name": "IBMPlexMono-BoldItalic.ttf",
+     "size": 144512,
+     "crc32": 628439670
+    },
+    {
+     "name": "IBMPlexMono-Regular.ttf",
+     "size": 135580,
+     "crc32": 669197564
+    }
+   ]
+  },
+  {
+   "name": "IBMPlexSans",
+   "description": "IBM corporate sans-serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "IBMPlexSans-Bold.ttf",
+     "size": 207396,
+     "crc32": 627176687
+    },
+    {
+     "name": "IBMPlexSans-Italic.ttf",
+     "size": 215392,
+     "crc32": 2383940083
+    },
+    {
+     "name": "IBMPlexSans-BoldItalic.ttf",
+     "size": 215936,
+     "crc32": 1950323083
+    },
+    {
+     "name": "IBMPlexSans-Regular.ttf",
+     "size": 207768,
+     "crc32": 2331810116
+    }
+   ]
+  },
+  {
+   "name": "IBMPlexSerif",
+   "description": "Professional serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "IBMPlexSerif-Bold.ttf",
+     "size": 163800,
+     "crc32": 2020398207
+    },
+    {
+     "name": "IBMPlexSerif-Italic.ttf",
+     "size": 173004,
+     "crc32": 2789790603
+    },
+    {
+     "name": "IBMPlexSerif-BoldItalic.ttf",
+     "size": 173032,
+     "crc32": 3330427808
+    },
+    {
+     "name": "IBMPlexSerif-Regular.ttf",
+     "size": 163068,
+     "crc32": 3309864318
+    }
+   ]
+  },
+  {
+   "name": "Inter",
+   "description": "Modern sans-serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "Inter-Bold.ttf",
+     "size": 264512,
+     "crc32": 2005589261
+    },
+    {
+     "name": "Inter-Italic.ttf",
+     "size": 266036,
+     "crc32": 140214485
+    },
+    {
+     "name": "Inter-BoldItalic.ttf",
+     "size": 272644,
+     "crc32": 4029664462
+    },
+    {
+     "name": "Inter-Regular.ttf",
+     "size": 262948,
+     "crc32": 1563760228
+    }
+   ]
+  },
+  {
+   "name": "Lexend Deca",
+   "description": "Friendly sans-serif for clear reading",
+   "languages": "Latin",
+   "files": [
+    {
+     "name": "LexendDeca-Bold.ttf",
+     "size": 53284,
+     "crc32": 1032986440
+    },
+    {
+     "name": "LexendDeca-Italic.ttf",
+     "size": 57976,
+     "crc32": 1723284565
+    },
+    {
+     "name": "LexendDeca-BoldItalic.ttf",
+     "size": 57656,
+     "crc32": 2233808356
+    },
+    {
+     "name": "LexendDeca-Regular.ttf",
+     "size": 69304,
+     "crc32": 500522858
+    }
+   ]
+  },
+  {
+   "name": "LexicaUltralegible",
+   "description": "Accessibility font for low vision / dyslexia",
+   "languages": "Latin",
+   "files": [
+    {
+     "name": "LexicaUltralegible-Bold.ttf",
+     "size": 54268,
+     "crc32": 2953387048
+    },
+    {
+     "name": "LexicaUltralegible-Italic.ttf",
+     "size": 56172,
+     "crc32": 2592341722
+    },
+    {
+     "name": "LexicaUltralegible-BoldItalic.ttf",
+     "size": 53688,
+     "crc32": 3377605130
+    },
+    {
+     "name": "LexicaUltralegible-Regular.ttf",
+     "size": 55812,
+     "crc32": 2424677999
+    }
+   ]
+  },
+  {
+   "name": "LibreBaskerville",
+   "description": "A serif reimplementing the classic Baskerville",
+   "languages": "Latin",
+   "files": [
+    {
+     "name": "LibreBaskerville-Bold.ttf",
+     "size": 154332,
+     "crc32": 2218003418
+    },
+    {
+     "name": "LibreBaskerville-Italic.ttf",
+     "size": 162224,
+     "crc32": 2032237074
+    },
+    {
+     "name": "LibreBaskerville-BoldItalic.ttf",
+     "size": 163664,
+     "crc32": 2421798343
+    },
+    {
+     "name": "LibreBaskerville-Regular.ttf",
+     "size": 156008,
+     "crc32": 3467909852
+    }
+   ]
+  },
+  {
+   "name": "Literata",
+   "description": "Screen-optimized serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "Literata-Bold.ttf",
+     "size": 221312,
+     "crc32": 1264522934
+    },
+    {
+     "name": "Literata-Italic.ttf",
+     "size": 206492,
+     "crc32": 2896497249
+    },
+    {
+     "name": "Literata-BoldItalic.ttf",
+     "size": 215904,
+     "crc32": 887892176
+    },
+    {
+     "name": "Literata-Regular.ttf",
+     "size": 215848,
+     "crc32": 1554861311
+    }
+   ]
+  },
+  {
+   "name": "Lora",
+   "description": "Calligraphic serif for literary reading",
+   "languages": "Latin, Cyrillic",
+   "files": [
+    {
+     "name": "Lora-Bold.ttf",
+     "size": 218640,
+     "crc32": 524342852
+    },
+    {
+     "name": "Lora-Italic.ttf",
+     "size": 206912,
+     "crc32": 1900356837
+    },
+    {
+     "name": "Lora-BoldItalic.ttf",
+     "size": 213560,
+     "crc32": 1752403913
+    },
+    {
+     "name": "Lora-Regular.ttf",
+     "size": 198380,
+     "crc32": 1994259967
+    }
+   ]
+  },
+  {
+   "name": "Merriweather",
+   "description": "Warm serif for long-form reading",
+   "languages": "Latin, Cyrillic",
+   "files": [
+    {
+     "name": "Merriweather-Bold.ttf",
+     "size": 282608,
+     "crc32": 2657724140
+    },
+    {
+     "name": "Merriweather-Italic.ttf",
+     "size": 272256,
+     "crc32": 2626502056
+    },
+    {
+     "name": "Merriweather-BoldItalic.ttf",
+     "size": 272088,
+     "crc32": 2030812648
+    },
+    {
+     "name": "Merriweather-Regular.ttf",
+     "size": 282844,
+     "crc32": 377522616
+    }
+   ]
+  },
+  {
+   "name": "NotoSansExtended",
+   "description": "Sans-serif",
+   "languages": "Latin, Greek, Cyrillic, Georgian, Armenian, Ethiopic",
+   "files": [
+    {
+     "name": "NotoSansExtended-Bold.ttf",
+     "size": 323236,
+     "crc32": 792244569
+    },
+    {
+     "name": "NotoSansExtended-Italic.ttf",
+     "size": 329080,
+     "crc32": 2177636188
+    },
+    {
+     "name": "NotoSansExtended-BoldItalic.ttf",
+     "size": 330568,
+     "crc32": 58059696
+    },
+    {
+     "name": "NotoSansExtended-Regular.ttf",
+     "size": 322048,
+     "crc32": 1636050310
+    }
+   ]
+  },
+  {
+   "name": "NotoSerifExtended",
+   "description": "Serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "NotoSerifExtended-Bold.ttf",
+     "size": 298892,
+     "crc32": 2952583315
+    },
+    {
+     "name": "NotoSerifExtended-Italic.ttf",
+     "size": 323728,
+     "crc32": 2788976608
+    },
+    {
+     "name": "NotoSerifExtended-BoldItalic.ttf",
+     "size": 324620,
+     "crc32": 3452999145
+    },
+    {
+     "name": "NotoSerifExtended-Regular.ttf",
+     "size": 297712,
+     "crc32": 2569015532
+    }
+   ]
+  },
+  {
+   "name": "OpenDyslexic",
+   "description": "Dyslexia-friendly font (Latin)",
+   "languages": "",
+   "files": [
+    {
+     "name": "OpenDyslexic-Bold.otf",
+     "size": 184004,
+     "crc32": 3499055985
+    },
+    {
+     "name": "OpenDyslexic-Italic.otf",
+     "size": 189768,
+     "crc32": 74446048
+    },
+    {
+     "name": "OpenDyslexic-BoldItalic.otf",
+     "size": 234364,
+     "crc32": 3174597887
+    },
+    {
+     "name": "OpenDyslexic-Regular.otf",
+     "size": 175808,
+     "crc32": 3012573229
+    }
+   ]
+  },
+  {
+   "name": "SourceCodePro",
+   "description": "Adobe monospace with excellent hinting",
+   "languages": "Latin",
+   "files": [
+    {
+     "name": "SourceCodePro-Bold.ttf",
+     "size": 206804,
+     "crc32": 2726449194
+    },
+    {
+     "name": "SourceCodePro-Italic.ttf",
+     "size": 166548,
+     "crc32": 2588859825
+    },
+    {
+     "name": "SourceCodePro-BoldItalic.ttf",
+     "size": 169140,
+     "crc32": 1995697800
+    },
+    {
+     "name": "SourceCodePro-Regular.ttf",
+     "size": 210312,
+     "crc32": 2362040184
+    }
+   ]
+  },
+  {
+   "name": "SourceSans3",
+   "description": "Adobe humanist sans-serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "SourceSans3-Bold.ttf",
+     "size": 428176,
+     "crc32": 2629117167
+    },
+    {
+     "name": "SourceSans3-Italic.ttf",
+     "size": 315812,
+     "crc32": 811236899
+    },
+    {
+     "name": "SourceSans3-BoldItalic.ttf",
+     "size": 318700,
+     "crc32": 21398946
+    },
+    {
+     "name": "SourceSans3-Regular.ttf",
+     "size": 431196,
+     "crc32": 2460776237
+    }
+   ]
+  },
+  {
+   "name": "SourceSerif4",
+   "description": "Adobe transitional serif",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "SourceSerif4-Bold.ttf",
+     "size": 271568,
+     "crc32": 1502692782
+    },
+    {
+     "name": "SourceSerif4-Italic.ttf",
+     "size": 187808,
+     "crc32": 2756640830
+    },
+    {
+     "name": "SourceSerif4-BoldItalic.ttf",
+     "size": 191832,
+     "crc32": 3351126733
+    },
+    {
+     "name": "SourceSerif4-Regular.ttf",
+     "size": 261868,
+     "crc32": 1989561168
+    }
+   ]
+  },
+  {
+   "name": "Tinos",
+   "description": "Refreshing serif font with improved on-screen readability",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "Tinos-Bold.ttf",
+     "size": 232384,
+     "crc32": 3480998225
+    },
+    {
+     "name": "Tinos-Italic.ttf",
+     "size": 240260,
+     "crc32": 2492746826
+    },
+    {
+     "name": "Tinos-BoldItalic.ttf",
+     "size": 238488,
+     "crc32": 1836603483
+    },
+    {
+     "name": "Tinos-Regular.ttf",
+     "size": 209264,
+     "crc32": 2173963355
+    }
+   ]
+  },
+  {
+   "name": "Vollkorn",
+   "description": "A serif for bread and butter use by Friedrich Althausen",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "Vollkorn-Bold.ttf",
+     "size": 300652,
+     "crc32": 2878565772
+    },
+    {
+     "name": "Vollkorn-Italic.ttf",
+     "size": 226172,
+     "crc32": 2571115312
+    },
+    {
+     "name": "Vollkorn-BoldItalic.ttf",
+     "size": 227884,
+     "crc32": 2323596212
+    },
+    {
+     "name": "Vollkorn-Regular.ttf",
+     "size": 298772,
+     "crc32": 2501481391
+    }
+   ]
+  }
+ ]
+}
