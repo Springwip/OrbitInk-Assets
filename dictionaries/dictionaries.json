@@ -26,6 +26,30 @@
    "sha256": "fbf7ceea155bb9c83524e84d9a3a55b1eb8a5e846bb9414f14d5be98f5cc6c00"
   },
   {
+   "name": "wiktionary-de",
+   "label": "Deutsch",
+   "size": 35408811,
+   "sha256": "e6edaf712c22813573acebe4beb3d00c241ffba3da936df1560e4e6bbb2b9e1a"
+  },
+  {
+   "name": "wikcionario-es",
+   "label": "Español",
+   "size": 15768393,
+   "sha256": "9af8fde4a2464ddbd832178dd3fc172348355d6930970f8fbfbb06082f46174c"
+  },
+  {
+   "name": "wikizionario-it",
+   "label": "Italiano",
+   "size": 14109237,
+   "sha256": "78558392442c73f91cc9832ebdc55b745951f4ac2e7107fd9d8ffcafb1380826"
+  },
+  {
+   "name": "wikiwoordenboek-nl",
+   "label": "Nederlands",
+   "size": 27279220,
+   "sha256": "90e2255cf8b251336ceaccee3465ce09d54690bb1d3a37ba8ddc10ecf96c1075"
+  },
+  {
    "name": "wiktionnaire-pt-fr",
    "label": "Português-français",
    "size": 2212589,

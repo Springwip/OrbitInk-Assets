@@ -54,7 +54,8 @@ The choice of families comes from [CrossInk](https://github.com/uxjulia/crossink
 [Wiktionary](https://www.wiktionary.org), converted to StarDict by
 [xxyzz](https://github.com/xxyzz/wiktionary_stardict). They are shared under [CC BY-SA
 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each archive carries its credit and the list
-of changes.
+of changes. The pages missing from the German, Italian and Dutch conversions come from the extracts of
+[Wiktextract](https://kaikki.org).
 
 | Archive | Content |
 | --- | --- |
@@ -62,6 +63,10 @@ of changes.
 | `wiktionnaire-fr-leger.zip` | French, without proper nouns, examples and etymologies |
 | `wikcionario-pt.zip` | Portuguese |
 | `wiktionary-en.zip` | English, definitions only |
+| `wiktionary-de.zip` | German |
+| `wikcionario-es.zip` | Spanish |
+| `wikizionario-it.zip` | Italian |
+| `wikiwoordenboek-nl.zip` | Dutch |
 | `wiktionnaire-pt-fr.zip` | Portuguese explained in French |
 | `wiktionnaire-en-fr.zip` | English explained in French |
 
