@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "languages": [
+  {
+   "name": "de",
+   "label": "Deutsch",
+   "size": 44738,
+   "sha256": "a799ecc2e9c1af2903d7214bd80bd9db906d6a2f3806df0e60b9472512881d3e"
+  },
+  {
+   "name": "es",
+   "label": "Español",
+   "size": 44813,
+   "sha256": "3fd6dabacef7045da53f6784f44b8349dd65ef6fa9620f465f636bbe3a45d8f0"
+  },
+  {
+   "name": "it",
+   "label": "Italiano",
+   "size": 44440,
+   "sha256": "2f251106ca0687e6193f5c351c88dd443f6b186b63a48f151ef5f1770cc2a531"
+  },
+  {
+   "name": "nl",
+   "label": "Nederlands",
+   "size": 42940,
+   "sha256": "b532209f6fd69bff9233782449fd931649df45f570f3167a4fc9b7457f8d1892"
+  },
+  {
+   "name": "pt",
+   "label": "Português (Brasil)",
+   "size": 43939,
+   "sha256": "8bd0e4fa02d888876ceeb8bcc45dbc1cd2b724e9fb49a0c1d572969ccdbf31d9"
+  },
+  {
+   "name": "pt2",
+   "label": "Português (Portugal)",
+   "size": 44241,
+   "sha256": "4c88aefd460d33454dbd2a39dd1a1f0379676aa9e3b83b62518a5d8aa2fa2f62"
+  }
+ ]
+}
