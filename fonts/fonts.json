@@ -353,6 +353,33 @@
    ]
   },
   {
+   "name": "Libron",
+   "description": "Newsreader made darker and plainer for e-ink",
+   "languages": "Latin",
+   "files": [
+    {
+     "name": "Libron-Bold.ttf",
+     "size": 158720,
+     "crc32": 2169651530
+    },
+    {
+     "name": "Libron-Italic.ttf",
+     "size": 178324,
+     "crc32": 1794523178
+    },
+    {
+     "name": "Libron-BoldItalic.ttf",
+     "size": 178708,
+     "crc32": 729763036
+    },
+    {
+     "name": "Libron-Regular.ttf",
+     "size": 157220,
+     "crc32": 814320427
+    }
+   ]
+  },
+  {
    "name": "Literata",
    "description": "Screen-optimized serif",
    "languages": "Latin, Greek, Cyrillic",
@@ -430,6 +457,60 @@
      "name": "Merriweather-Regular.ttf",
      "size": 282844,
      "crc32": 377522616
+    }
+   ]
+  },
+  {
+   "name": "NV Garamond",
+   "description": "EB Garamond, slightly larger for e-readers",
+   "languages": "Latin, Greek, Cyrillic",
+   "files": [
+    {
+     "name": "NVGaramond-Bold.ttf",
+     "size": 724932,
+     "crc32": 642671027
+    },
+    {
+     "name": "NVGaramond-Italic.ttf",
+     "size": 644340,
+     "crc32": 2793018650
+    },
+    {
+     "name": "NVGaramond-BoldItalic.ttf",
+     "size": 668028,
+     "crc32": 964999587
+    },
+    {
+     "name": "NVGaramond-Regular.ttf",
+     "size": 677616,
+     "crc32": 500152305
+    }
+   ]
+  },
+  {
+   "name": "NV Jost",
+   "description": "Geometric sans-serif in the spirit of Futura",
+   "languages": "Latin, Cyrillic",
+   "files": [
+    {
+     "name": "NVJost-Bold.ttf",
+     "size": 57092,
+     "crc32": 1327579826
+    },
+    {
+     "name": "NVJost-Italic.ttf",
+     "size": 61536,
+     "crc32": 1673552962
+    },
+    {
+     "name": "NVJost-BoldItalic.ttf",
+     "size": 61548,
+     "crc32": 1116693144
+    },
+    {
+     "name": "NVJost-Regular.ttf",
+     "size": 56980,
+     "crc32": 1203227232
     }
    ]
   },

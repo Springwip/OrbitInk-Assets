@@ -33,9 +33,12 @@ CJK SC, under the same license.
 | Lexend Deca | [github.com/googlefonts/lexend](https://github.com/googlefonts/lexend) | [OFL 1.1](fonts/licenses/LexendDeca.txt) | cut |
 | LexicaUltralegible | [github.com/jacobxperez/lexica-ultralegible](https://github.com/jacobxperez/lexica-ultralegible) | [OFL 1.1](fonts/licenses/LexicaUltralegible.txt) | cut |
 | LibreBaskerville | [github.com/impallari/Libre-Baskerville](https://github.com/impallari/Libre-Baskerville) | [OFL 1.1](fonts/licenses/LibreBaskerville.txt) | unmodified |
+| Libron | [github.com/nicoverbruggen/libron](https://github.com/nicoverbruggen/libron) | [OFL 1.1](fonts/licenses/Libron.txt) | unmodified |
 | Literata | [github.com/googlefonts/literata](https://github.com/googlefonts/literata) | [OFL 1.1](fonts/licenses/Literata.txt) | cut |
 | Lora | [github.com/cyrealtype/Lora-Cyrillic](https://github.com/cyrealtype/Lora-Cyrillic) | [OFL 1.1](fonts/licenses/Lora.txt) | unmodified |
 | Merriweather | [github.com/SorkinType/Merriweather](https://github.com/SorkinType/Merriweather) | [OFL 1.1](fonts/licenses/Merriweather.txt) | unmodified |
+| NV Garamond | [github.com/nicoverbruggen/ebook-fonts](https://github.com/nicoverbruggen/ebook-fonts) | [OFL 1.1](fonts/licenses/NVGaramond.txt) | cut |
+| NV Jost | [github.com/nicoverbruggen/ebook-fonts](https://github.com/nicoverbruggen/ebook-fonts) | [OFL 1.1](fonts/licenses/NVJost.txt) | cut |
 | NotoSansExtended | [github.com/notofonts/latin-greek-cyrillic](https://github.com/notofonts/latin-greek-cyrillic) | [OFL 1.1](fonts/licenses/NotoSansExtended.txt) | cut |
 | NotoSerifExtended | [github.com/notofonts/latin-greek-cyrillic](https://github.com/notofonts/latin-greek-cyrillic) | [OFL 1.1](fonts/licenses/NotoSerifExtended.txt) | cut |
 | OpenDyslexic | [github.com/antijingoist/opendyslexic](https://github.com/antijingoist/opendyslexic) | [OFL 1.1](fonts/licenses/OpenDyslexic.txt) | unmodified |
