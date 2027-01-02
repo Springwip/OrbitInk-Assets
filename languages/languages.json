@@ -4,38 +4,38 @@
   {
    "name": "de",
    "label": "Deutsch",
-   "size": 44738,
-   "sha256": "a799ecc2e9c1af2903d7214bd80bd9db906d6a2f3806df0e60b9472512881d3e"
+   "size": 45312,
+   "sha256": "3f3d906b809e0f80e857e481cdeefe50c095d40d3c1bcf34c79b6c1abb4c1fa1"
   },
   {
    "name": "es",
    "label": "Español",
-   "size": 44813,
-   "sha256": "3fd6dabacef7045da53f6784f44b8349dd65ef6fa9620f465f636bbe3a45d8f0"
+   "size": 45361,
+   "sha256": "c9880b759eb945340832abf23267ba7eadd3363df33b8b6b59938944def90ff8"
   },
   {
    "name": "it",
    "label": "Italiano",
-   "size": 44440,
-   "sha256": "2f251106ca0687e6193f5c351c88dd443f6b186b63a48f151ef5f1770cc2a531"
+   "size": 44965,
+   "sha256": "25cc34242a9faf06a2fe7992a3b213de03f7c2dc46ccaf406ac42aadc007ff8f"
   },
   {
    "name": "nl",
    "label": "Nederlands",
-   "size": 42940,
-   "sha256": "b532209f6fd69bff9233782449fd931649df45f570f3167a4fc9b7457f8d1892"
+   "size": 43474,
+   "sha256": "f90fb2df73b7a0b8766221f566fa98c42071b9f30c72c86cd9775b5f070ee9c7"
   },
   {
    "name": "pt",
    "label": "Português (Brasil)",
-   "size": 43939,
-   "sha256": "8bd0e4fa02d888876ceeb8bcc45dbc1cd2b724e9fb49a0c1d572969ccdbf31d9"
+   "size": 44459,
+   "sha256": "8f40c70ac7d689ea8c1f867590303f7cc2adb125d91df2846c8e3a0e92c8c220"
   },
   {
    "name": "pt2",
    "label": "Português (Portugal)",
-   "size": 44241,
-   "sha256": "4c88aefd460d33454dbd2a39dd1a1f0379676aa9e3b83b62518a5d8aa2fa2f62"
+   "size": 44814,
+   "sha256": "3c606ea0c23a98d4e56b33cd12d7aa878b1bb6c86294bc84709a106f95e9555f"
   }
  ]
 }
